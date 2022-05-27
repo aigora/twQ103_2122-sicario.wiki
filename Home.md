@@ -1,17 +1,17 @@
-##### SICARIO
-![](https://github.com/aigora/punto_inicio/blob/master/logo_Wiki.png)
+###  SICARIO ### 
+![](https://github.com/aigora/punto_inicio/blob/master/images/logo_Wiki.png)
 
 ¡Bienvenido a la Wiki de Sicario!
 
 Aquí puedes encontrar toda la información necesaria para comenzar a utilizar correctamente el programa.
 
 
-¿Qué es Sicario?
+``¿Qué es Sicario?``
 Es un proyecto realizado en lenguaje C. En este juego atrévete a resolver un asesinato a base de preguntas y respuestas, donde podrás ir descartando a los posibles sospechosos hasta por fin dar con el verdadero asesino y conseguir así la mayor puntuación
 
 ![Esta es una imagen](menudeinicio)
 
-¿Qué se puede hacer en Sicario?
+``¿Qué se puede hacer en Sicario?``
 En cuanto compilas, te hace elegir entre el numero de jugadores que van a participar. A continuación, se muestra ante ti una menú con 4 opciones, donde deberás elegir la opción que prefieras, de la a-b (que podrás escribir en mayúsculas o minúsculas). Las funciones son:
 
 * 'A' donde eliges ver el tutorial
@@ -26,5 +26,5 @@ Aquí puedes ver el nombre de cada jugador que ha pasado por el juego junto con 
 * 'D' salir del programa
 ![ESta es una imagen](cerrando el programa)
 
-DISFRUTA DEL JUEGO
+### DISFRUTA DEL JUEGO ### 
 ![](saliendodelprograma)
