@@ -12,7 +12,14 @@ Es un proyecto realizado en lenguaje C. En este juego atrévete a resolver un as
 ![Esta es una imagen](https://github.com/aigora/twQ103_2122-sicario/blob/master/menudeinicio.png)
 
 # ¿Qué se puede hacer en Sicario? # 
-En cuanto compilas, te hace elegir entre el numero de jugadores que van a participar. A continuación, se muestra ante ti una menú con 4 opciones, donde deberás elegir la opción que prefieras, de la a-b (que podrás escribir en mayúsculas o minúsculas). Las funciones son:
+En cuanto compilas, te aparece en pantalla el nombre del juego realizado con una función, `void banner()`, te hace elegir entre el numero de jugadores que van a participar. A continuación, se muestra ante ti una menú con 4 opciones, con un código 
+```
+switch(){
+case:
+break;
+}
+```
+donde deberás elegir la opción que prefieras, de la a-b (que podrás escribir en mayúsculas o minúsculas). Las funciones son:
 
 * 'A' donde eliges ver el tutorial 
 Aquí te cuenta de forma resumida la historia que hay por detrás del juego para que te metas en el papel de detective. Al final, se te marcan unas pautas que debes de seguir para poder completar el juego.
@@ -24,10 +31,11 @@ Comienza presentándole el juego, y continua con la ronda de preguntas que le ll
 Aquí puedes ver el nombre de cada jugador que ha pasado por el juego junto con la puntuación obtenida al final del programa.
 
 * 'D' salir del programa
+Aqui se presenta otra función `void banner1 ()` donde te imprime en pantalla la siguiente imagen.
 ![ESta es una imagen](https://github.com/aigora/twQ103_2122-sicario/blob/master/cerrando%20el%20programa.png)
 
 # Pruebas # 
-El juego se inicia con la historia inicial, te explica que debes ir apuntando las pistas que vayas consiguiendo en cada pregunta para poder resolver el asesinato. Estas preguntas son bastante sencillas, las cuales un detective debe de ser capaz de responderlas.
+El juego se inicia con la historia inicial, con un ``void tutorial()``, una función donde se localiza el tutorial. Aquí te explica que debes ir apuntando las pistas que vayas consiguiendo en cada pregunta para poder resolver el asesinato. Estas preguntas son bastante sencillas, las cuales un detective debe de ser capaz de responderlas. Estas preguntas son hechas a través de un código ```int main(){}```
 
 Las pistas obtenidas, te llevan a realizar un pequeño descarte en la pregunta final. En la pregunta final y decisiva se te presentan 5 sospechosos con distintos motivos del asesinato de merinu.
 
