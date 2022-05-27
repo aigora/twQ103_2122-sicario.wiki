@@ -1,5 +1,5 @@
 ##### SICARIO
-![Esta es una imagen](logo.png)
+![](https://github.com/aigora/punto_inicio/blob/master/logo_Wiki.png)
 
 ¡Bienvenido a la Wiki de Sicario!
 
@@ -26,4 +26,5 @@ Aquí puedes ver el nombre de cada jugador que ha pasado por el juego junto con 
 * 'D' salir del programa
 ![ESta es una imagen](cerrando el programa)
 
-
+DISFRUTA DEL JUEGO
+![](saliendodelprograma)
